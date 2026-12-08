@@ -2,6 +2,8 @@
 
 A free, standalone airline miles value calculator. Pure static site: no build step, no dependencies.
 
+This tool is part of [LoyaltyTip](https://www.loyaltytip.com/), a frequent traveler resource covering airline and hotel loyalty programs, points values, award charts, promotions and status guides. For the full value chart, program-by-program guidance and buying advice, see the [airline miles value chart and buying guide on LoyaltyTip](https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/).
+
 ## Files
 
 - `index.html` — the full tool page (value chart, calculator, formula, FAQ)
@@ -20,7 +22,3 @@ Values in the chart are US cents as of December 2026, following The Points Guy's
 4. Under **Build and deployment → Source**, select **Deploy from a branch**.
 5. Choose branch `main` (or `master`) and folder `/ (root)`, then save.
 6. After a minute or two the site is live at `https://<username>.github.io/<repository-name>/`.
-
-## Backlink
-
-The page links to https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/ with the keyword anchor "airline miles value chart and buying guide on LoyaltyTip". Keep this link; it is a dofollow link back to the main site.
