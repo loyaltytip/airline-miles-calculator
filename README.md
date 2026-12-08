@@ -1,0 +1,26 @@
+# Airline Miles Calculator
+
+A free, standalone airline miles value calculator. Pure static site: no build step, no dependencies.
+
+## Files
+
+- `index.html` — the full tool page (value chart, calculator, formula, FAQ)
+- `style.css` — responsive styling
+- `app.js` — calculator logic; reads the value chart table as its single data source
+
+## Data source
+
+Values in the chart are US cents as of December 2026, following The Points Guy's December valuation table. To update, edit the figures in the `table.lt-table` rows in `index.html`; the calculator picks up low, typical and high values from that table automatically — no JavaScript change needed.
+
+## Deploy to GitHub Pages
+
+1. Create a new public repository on GitHub (any name, e.g. `airline-miles-calculator`).
+2. Upload the three files (`index.html`, `style.css`, `app.js`) to the repository root. You can drag and drop them in the web interface.
+3. Go to repository **Settings → Pages**.
+4. Under **Build and deployment → Source**, select **Deploy from a branch**.
+5. Choose branch `main` (or `master`) and folder `/ (root)`, then save.
+6. After a minute or two the site is live at `https://<username>.github.io/<repository-name>/`.
+
+## Backlink
+
+The page links to https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/ with the keyword anchor "airline miles value chart and buying guide on LoyaltyTip". Keep this link; it is a dofollow link back to the main site.
