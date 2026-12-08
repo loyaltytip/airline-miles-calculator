@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Airline Miles Calculator — Free Miles to Dollars Tool</title>
+<meta name="description" content="Free airline miles calculator. See what 100,000 miles are worth across 10 programs, test a buy decision, and price a real award with taxes included.">
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="brand" href="#top">Miles&nbsp;Calculator<span class="brand-dot">.</span></a>
+    <nav class="topnav">
+      <a href="#calculator">Calculator</a>
+      <a href="#chart">Value chart</a>
+      <a href="#formula">Formula</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Updated December 2026</p>
+    <h1>Airline Miles Calculator</h1>
+    <p class="lede">An airline miles calculator turns a balance into a dollar figure you can act on. Enter your program and miles to see the low, typical and high value of your balance, then price a specific award with taxes included to find out whether miles or cash is the better deal. The range is a screen; the formula at the bottom settles the decision.</p>
+  </div>
+</section>
+
+<section id="calculator" class="section">
+  <div class="wrap">
+    <div class="calc-card">
+      <h2>Screen a balance, then price the award</h2>
+
+      <div class="grid3">
+        <div class="field">
+          <label for="programme">Program</label>
+          <select id="programme"><option value="">Loading the chart…</option></select>
+        </div>
+        <div class="field">
+          <label for="miles">Miles or points</label>
+          <input id="miles" type="number" min="1000" max="10000000" step="1000" value="100000" inputmode="numeric">
+          <span class="hint">Whole balance, not the shortfall.</span>
+        </div>
+        <div class="field">
+          <label for="price">Price per mile (optional)</label>
+          <input id="price" type="number" min="0" max="20" step="0.01" inputmode="decimal" placeholder="e.g. 1.69">
+          <span class="hint">Cents. Compared with the chart value.</span>
+        </div>
+      </div>
+
+      <div class="out" id="out" role="status" aria-live="polite">
+        <div class="nums">
+          <div class="num"><span class="lbl">Low</span><strong id="low">—</strong><small id="lowc">—</small></div>
+          <div class="num"><span class="lbl">Typical</span><strong id="typ">—</strong><small id="typc">—</small></div>
+          <div class="num"><span class="lbl">High</span><strong id="high">—</strong><small id="highc">—</small></div>
+        </div>
+        <div class="bar"><i id="fill"></i><b id="mark"></b></div>
+        <div class="scale"><span>0¢</span><span id="scale">4¢ per mile</span></div>
+        <div class="advice"><strong id="verdict">—</strong><p id="why">—</p></div>
+        <div class="real" id="real">—</div>
+        <p class="realnote" id="realnote">—</p>
+      </div>
+
+      <h3 class="sub">Now price one award you can actually book</h3>
+      <div class="grid3">
+        <div class="field">
+          <label for="fare">Cash fare of that flight ($)</label>
+          <input id="fare" type="number" min="0" step="1" inputmode="decimal" placeholder="e.g. 600">
+        </div>
+        <div class="field">
+          <label for="awardmiles">Miles that award costs</label>
+          <input id="awardmiles" type="number" min="0" step="1000" inputmode="numeric" placeholder="e.g. 60000">
+        </div>
+        <div class="field">
+          <label for="fees">Taxes and surcharges ($)</label>
+          <input id="fees" type="number" min="0" step="0.01" inputmode="decimal" placeholder="e.g. 5.60">
+          <span class="hint">Include fuel surcharges. This is the net value.</span>
+        </div>
+      </div>
+
+      <p class="note"><strong>Why there is no cabin multiplier.</strong> A flat 1.8× would understate a fixed-chart business award on LifeMiles or Aeroplan and overstate a dynamically priced one on Delta or Flying Blue. Southwest has no first class and American ended international Flagship First, so a universal cabin dropdown would offer seats that cannot be booked. Use the range to screen; use the formula with the real fare, mile price and taxes to decide.</p>
+    </div>
+  </div>
+</section>
+
+<section id="chart" class="section">
+  <div class="wrap">
+    <h2>Airline miles value chart</h2>
+    <p>The low and high columns are the realistic band for an ordinary redemption; the typical column is the figure to use when you are deciding whether to keep, buy or transfer a balance. One hundred thousand miles at 1.2 cents is $1,200 of travel — arithmetic, not a promise.</p>
+    <div class="tscroll">
+      <table class="lt-table">
+        <thead>
+          <tr><th>Program</th><th>Value per mile</th><th>Typical</th><th>100,000 miles worth</th><th>Where the value comes from</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Alaska Atmos Rewards</td><td>1.1 – 2.0¢</td><td>1.6¢</td><td>$1,100 – $2,000</td><td>Distance-based partner chart with no fuel surcharges</td></tr>
+          <tr><td>Avianca LifeMiles</td><td>1.3 – 1.9¢</td><td>1.65¢</td><td>$1,300 – $1,900</td><td>Star Alliance partner awards at flat chart prices</td></tr>
+          <tr><td>American AAdvantage</td><td>1.0 – 1.7¢</td><td>1.45¢</td><td>$1,000 – $1,700</td><td>No blackout dates and no close-in fee on most awards</td></tr>
+          <tr><td>Air Canada Aeroplan</td><td>1.0 – 1.7¢</td><td>1.4¢</td><td>$1,000 – $1,700</td><td>Distance chart with generous stopovers</td></tr>
+          <tr><td>Air France–KLM Flying Blue</td><td>1.0 – 1.9¢</td><td>1.45¢</td><td>$1,000 – $1,900</td><td>Dynamic pricing, best during Promo Rewards months</td></tr>
+          <tr><td>Avios family (BA, Iberia, AerClub, Finnair, Qatar)</td><td>1.0 – 1.6¢</td><td>1.35¢</td><td>$1,000 – $1,600</td><td>Short-haul distance bands; Finnair has a fixed zone chart</td></tr>
+          <tr><td>JetBlue TrueBlue</td><td>1.0 – 1.5¢</td><td>1.35¢</td><td>$1,000 – $1,500</td><td>Revenue-based pricing with no blackout dates</td></tr>
+          <tr><td>Southwest Rapid Rewards</td><td>1.0 – 1.4¢</td><td>1.25¢</td><td>$1,000 – $1,400</td><td>Points track the cash fare; bags and changes are free</td></tr>
+          <tr><td>United MileagePlus</td><td>0.9 – 1.5¢</td><td>1.2¢</td><td>$900 – $1,500</td><td>Saver awards and the Excursionist Perk</td></tr>
+          <tr><td>Delta SkyMiles</td><td>0.8 – 1.5¢</td><td>1.2¢</td><td>$800 – $1,500</td><td>Last-minute domestic bookings with no award fees</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="source">Values are US cents as of December 2026 and follow the December valuation table published by The Points Guy. NerdWallet often differs on individual programs, so its figures are discussed rather than blended into one number.</p>
+  </div>
+</section>
+
+<section id="formula" class="section alt">
+  <div class="wrap">
+    <h2>The only formula you need</h2>
+    <p>One calculation decides any redemption:</p>
+    <p class="formula">(Cash price of the ticket − taxes you still pay on the award) ÷ miles required × 100 = cents per mile.</p>
+    <p>Run it on a $450 ticket that costs 30,000 miles plus $5.60 in security fees. Subtract the $5.60 you pay either way, leaving $444.40 of saved money. Divide by 30,000 to get $0.0148 per mile, then multiply by 100: 1.48 cents per mile. Against a 1.2-cent United or Delta mile that is a good use. Against a 1.65-cent LifeMiles balance it is a poor one — you would have been better paying cash and keeping the points for a Star Alliance business seat.</p>
+    <p>Use the fare you would actually pay, not a fare you saw once on a sale page. If you would not have bought the ticket at that price, the saving is imaginary and the miles were simply spent. Subtract only the taxes and fees the award forces you to pay, since those are costs the cash ticket avoids. Everything else is a refinement of this one calculation.</p>
+  </div>
+</section>
+
+<section id="rules" class="section">
+  <div class="wrap">
+    <h2>Three rules that protect your miles</h2>
+    <div class="cards">
+      <div class="card"><h3>Do not hoard past an expiry date</h3><p>Alaska and Delta do not expire balances. The clocks elsewhere are specific: British Airways and other Avios programs use 36 months of inactivity, Flying Blue uses 24, Aeroplan uses 18 and Avianca LifeMiles uses 12. A mile that lapses is worth zero regardless of the table above. Keep at least one qualifying earn activity inside the window. Flying Blue and LifeMiles require new earnings, so redeeming a small award will not protect the balance.</p></div>
+      <div class="card"><h3>Compare the buy price to the value, not to zero</h3><p>Flying Blue has traded around 1.69 cents per mile and AAdvantage around 2.26 cents on some offers. Against a typical redemption value of 1.45 cents, those prices only work if you have already found an award that returns more. Buying speculatively, without a seat in mind, is how a discount turns into a loss.</p></div>
+      <div class="card"><h3>A shared currency does not mean a shared value</h3><p>Avios is the most misunderstood row because the transfer network is shared but the award charts are not. Finnair uses a fixed zone chart with no peak surcharge, British Airways uses a distance band with peak dates and large surcharges, and Iberia is separately strong for short hops to Spain. Where you hold the miles decides which chart you can use.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="section alt">
+  <div class="wrap">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How much are airline miles worth?</summary><p>Most airline miles are worth between 1.0 and 1.5 US cents each in 2026. Alaska Atmos Rewards and Avianca LifeMiles sit above that range at about 1.6 and 1.65 cents, while United and Delta sit at roughly 1.2 cents. The exact value depends on the cash fare of the flight you replace.</p></details>
+    <details><summary>How much are 100,000 airline miles worth?</summary><p>At the typical values in the chart, 100,000 miles are worth between $1,200 and $1,650 for most programs. The same balance is worth $800 at the bottom of the band and up to $2,000 in an exceptional Alaska partner redemption. These are travel values, not cash you can withdraw.</p></details>
+    <details><summary>Are airline miles worth more than hotel points?</summary><p>Usually yes. Airline miles typically return 1.0 to 1.5 cents each, while most hotel points return 0.4 to 0.9 cents. World of Hyatt and Accor are the exceptions that can match or beat a mile.</p></details>
+    <details><summary>Which airline miles are worth the most?</summary><p>Avianca LifeMiles and Alaska Atmos Rewards have the highest typical values in 2026 at roughly 1.65 and 1.6 cents. That does not make them universally best: LifeMiles depends on Star availability, and Alaska's value comes from partners rather than its own flights. The program you can actually use beats the one with the highest number.</p></details>
+    <details><summary>Is it worth buying airline miles?</summary><p>Only when the price per mile is below the value you will get from a specific award. Flying Blue at around 1.69 cents and AAdvantage at around 2.26 cents can both be poor purchases against a typical 1.45-cent redemption, and good ones against a business seat that returns more. Buy the shortfall on a booking you have already priced, not a balance you hope to use later.</p></details>
+    <details><summary>Do airline miles expire?</summary><p>It depends on the program. Alaska and Delta do not expire miles. British Airways and other Avios programs use 36 months of inactivity, Flying Blue uses 24, Aeroplan uses 18 and Avianca LifeMiles uses 12. A qualifying earning activity restarts the clock, but redeeming does not count at every program: Flying Blue and LifeMiles require new earnings, so spending a small balance will not protect it.</p></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Go deeper</h2>
+    <p>For the full airline miles value chart, the buy-versus-earn test, and program-by-program guidance, read the <a href="https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/">airline miles value chart and buying guide on LoyaltyTip</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap"><p>Values as of December 2026. This tool is for planning, not a quote from any airline. Built and maintained by <a href="https://www.loyaltytip.com/">LoyaltyTip</a>, where you will find the full value charts and program guides.</p></div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
