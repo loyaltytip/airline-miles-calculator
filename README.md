@@ -14,7 +14,7 @@ This tool is part of [LoyaltyTip](https://www.loyaltytip.com/), a frequent trave
 
 ## Data source
 
-Values in the chart are US cents as of December 2026, following The Points Guy's December valuation table. To update, edit the figures in the `table.lt-table` rows in `index.html`; the calculator picks up low, typical and high values from that table automatically — no JavaScript change needed.
+Values in the chart are US cents as of December 2026, following The Points Guy's December valuation table. The full write-up, including the programme-by-programme reasoning and the formula behind the calculator, is the [airline miles value chart on LoyaltyTip](https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/). To update, edit the figures in the `table.lt-table` rows in `index.html`; the calculator picks up low, typical and high values from that table automatically — no JavaScript change needed.
 
 ## Deploy to GitHub Pages
 
