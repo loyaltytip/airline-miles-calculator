@@ -4,6 +4,12 @@
 
 A free, standalone airline miles value calculator. Pure static site: no build step, no dependencies.
 
+## Version and citation
+
+Current release: **v1.1.0** (18 December 2026). See [CHANGELOG.md](CHANGELOG.md) for dated changes.
+
+To reference this tool, cite: LoyaltyTip, *Airline Miles Calculator*, v1.1 (December 2026), [loyaltytip.github.io/airline-miles-calculator/](https://loyaltytip.github.io/airline-miles-calculator/). Typical values follow The Points Guy's December 2026 valuation table; the methodology and programme-by-programme reasoning are on the [LoyaltyTip value chart](https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/).
+
 This tool is part of [LoyaltyTip](https://www.loyaltytip.com/), a frequent traveler resource covering airline and hotel loyalty programs, points values, award charts, promotions and status guides. For the full value chart, program-by-program guidance and buying advice, see the [airline miles value chart and buying guide on LoyaltyTip](https://www.loyaltytip.com/airline/how-much-are-airline-miles-worth/).
 
 ## Files
